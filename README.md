@@ -2,7 +2,7 @@
 
 A data Analyst who panics (a tad bit) when dashboards break without prior information, so I started building the data systems that catch it before stakeholders do.
 
-I used to work in Supply Chain Analytics at [Novonesis](https://www.novonesis.com/) (Bengaluru) - living inside Power BI, KNIME, Snowflake. Sometimes Python, OpenAI too. Lately, I have been on the lookout for better-fitting roles in data analytics, data science and business intelligence.
+I work in Supply Chain - Production at [H&M](https://hmgroup.com/) (Bengaluru).
 
 ---
 
